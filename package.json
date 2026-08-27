@@ -1,0 +1,53 @@
+{
+  "name": "@brightfutures0/fraud-checker-bd-courier",
+  "version": "1.0.0",
+  "description": "Check customer fraud/delivery statistics across Bangladeshi couriers (Steadfast, Pathao, Paperfly, Carrybee, RedX). Node port of the azmolla/fraud-checker-bd-courier PHP package.",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    ".env.example"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "courier",
+    "bangladesh",
+    "bd",
+    "fraud-check",
+    "fraud",
+    "steadfast",
+    "pathao",
+    "paperfly",
+    "carrybee",
+    "redx",
+    "delivery",
+    "parcel"
+  ],
+  "author": "Bright Future Softs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdshahincoder/fraud-checker-bd-courier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mdshahincoder/fraud-checker-bd-courier/issues"
+  },
+  "homepage": "https://github.com/mdshahincoder/fraud-checker-bd-courier#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
