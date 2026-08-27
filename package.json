@@ -37,12 +37,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mdshahincoder/fraud-checker-bd-courier.git"
+    "url": "git+https://github.com/brightfuturesoft/fraud-checker-bd-courier.git"
   },
   "bugs": {
-    "url": "https://github.com/mdshahincoder/fraud-checker-bd-courier/issues"
+    "url": "https://github.com/brightfuturesoft/fraud-checker-bd-courier/issues"
   },
-  "homepage": "https://github.com/mdshahincoder/fraud-checker-bd-courier#readme",
+  "homepage": "https://github.com/brightfuturesoft/fraud-checker-bd-courier#readme",
   "publishConfig": {
     "access": "public"
   },
